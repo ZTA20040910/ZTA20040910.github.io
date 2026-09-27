@@ -19,11 +19,11 @@ redirect_from:
 
 Welcome to Tianao Zhang's (张天骜) personal website!
 
-I am currently a junior undergraduate student at [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/), majoring in Engineering Mechanics.
+I am currently a fourth-year undergraduate student at [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/), majoring in Engineering Mechanics.
 
-I am fortunate to be advised by Prof. [Yulun Zhang](https://yulunzhang.com/) from the [School of Computer Science](https://www.cs.sjtu.edu.cn/en/), [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/).
+I am fortunate to be advised by Prof. [Linghe Kong](https://www.cs.sjtu.edu.cn/~linghe.kong/) from the [School of Computer Science](https://www.cs.sjtu.edu.cn/en/), [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/). I also collaborate with Prof. [Yulun Zhang](https://yulunzhang.com/).
 
-My research focuses on model compression and acceleration for Large Language Models (LLMs) and Diffusion Diffusion Large Language Models (dLLMs), with an emphasis on techniques such as binarization and post-training quantization. I am dedicated to building powerful yet resource-efficient AI systems that push the boundaries of computational efficiency. ⚡
+My research focuses on model compression and acceleration for Large Language Models (LLMs), with an emphasis on techniques such as binarization and post-training quantization. I am dedicated to building powerful yet resource-efficient AI systems that push the boundaries of computational efficiency. ⚡
 
 I am always open to collaborations and academic discussions! Feel free to reach out via email at [ztaztazta2785@gmail.com](mailto:ztaztazta2785@gmail.com) or via WeChat (ID:ZTAZTAZTAZTAZTA).
 
@@ -35,6 +35,16 @@ I am always open to collaborations and academic discussions! Feel free to reach 
 - _2025.01_: &nbsp;🎉🎉 Our paper **ARB-LLM** has been accepted to **ICLR 2025**!
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/d2quant.png' alt="D²Quant framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[D<sup>2</sup>Quant: Accurate Low-bit Post-Training Weight Quantization for LLMs](https://arxiv.org/abs/2602.02546)
+
+Xianglong Yan<sup>1</sup>, Chengzhu Bao<sup>1</sup>, Zhiteng Li, **Tianao Zhang**, Shaoqiu Zhang, Ruobing Xie, Xingwu Sun, and Yulun Zhang\*
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2026</div><img src='images/quant-dllm.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -62,26 +72,6 @@ Xianglong Yan<sup>1</sup>, Chengzhu Bao<sup>1</sup>, Zhiteng Li, **Tianao Zhang*
 [ARB-LLM: Alternating Refined Binarizations for Large Language Models](https://arxiv.org/abs/2410.03129)
 
 Zhiteng Li<sup>1</sup>, Xianglong Yan<sup>1</sup>, **Tianao Zhang**, Haotong Qin, Dong Xie, Jiang Tian, Zhongchao Shi, Linghe Kong\*, Yulun Zhang\*, and Xiaokang Yang
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/recalkv.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[ReCalKV: Low-Rank KV Cache Compression via Head Reordering and Offline Calibration](https://arxiv.org/abs/2505.24357)
-
-Xianglong Yan<sup>1</sup>, Zhiteng Li<sup>1</sup>, **Tianao Zhang**, Haotong Qin, Linghe Kong, Yulun Zhang\*, and Xiaokang Yang
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/pbs2p.png' alt="sym" width="100%"></div></div>
-<div class='paper-box-text' markdown="1">
-
-[Progressive Binarization with Semi-Structured Pruning for LLMs](https://arxiv.org/abs/2502.01705)
-
-Xianglong Yan<sup>1</sup>, **Tianao Zhang**<sup>1</sup>, Zhiteng Li, Haotong Qin, and Yulun Zhang\*
 
 </div>
 </div>
@@ -115,8 +105,10 @@ Xianglong Yan<sup>1</sup>, **Tianao Zhang**<sup>1</sup>, Zhiteng Li, Haotong Qin
 
 # 🤝 Academic Service
 
-- Reviewer of ICLR 2026.
+- Reviewer, ICLR 2027.
+- Reviewer, ICLR 2026.
 
 # 💻 Internships
 
-- _2025.7 - 2025.12_, AI Algorithm Engineer, [Huawei](https://www.huawei.com/cn/), Shanghai, China.
+- _2026.04 - 2026.09_, Model Acceleration Group, [Tencent Hunyuan](https://hunyuan.tencent.com/).
+- _2025.07 - 2025.12_, AI Algorithm Engineer, [Huawei](https://www.huawei.com/cn/).

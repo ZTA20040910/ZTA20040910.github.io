@@ -21,7 +21,7 @@ Welcome to Tianao Zhang's (张天骜) personal website!
 
 I am currently a fourth-year undergraduate student at [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/), majoring in Engineering Mechanics.
 
-I am fortunate to be advised by Prof. [Linghe Kong](https://www.cs.sjtu.edu.cn/~linghe.kong/) from the [School of Computer Science](https://www.cs.sjtu.edu.cn/en/), [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/). I also collaborate with Prof. [Yulun Zhang](https://yulunzhang.com/).
+I am an **incoming PhD student** in the [School of Computer Science](https://www.cs.sjtu.edu.cn/en/) at SJTU and will pursue my PhD directly after completing my bachelor's degree. My PhD advisor will be Prof. [Linghe Kong (孔令和)](https://www.cs.sjtu.edu.cn/~linghe.kong/), who currently advises my research. I also collaborate with Prof. [Yulun Zhang](https://yulunzhang.com/).
 
 My research focuses on model compression and acceleration for Large Language Models (LLMs), with an emphasis on techniques such as binarization and post-training quantization. I am dedicated to building powerful yet resource-efficient AI systems that push the boundaries of computational efficiency. ⚡
 
@@ -94,6 +94,7 @@ Zhiteng Li<sup>1</sup>, Xianglong Yan<sup>1</sup>, **Tianao Zhang**, Haotong Qin
 
 # 📖 Educations
 
+- _Incoming_, PhD (direct-entry) at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), Shanghai, China. Advisor: Prof. [Linghe Kong (孔令和)](https://www.cs.sjtu.edu.cn/~linghe.kong/).
 - _2023.09 - now_, B.Eng. at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), Shanghai, China.
 - _2020.09 - 2023.06_, High School, [The Experimental High School Attached to Beijing Normal University](http://www.sdsz.com.cn/), Beijing, China.
 

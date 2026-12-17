@@ -21,7 +21,7 @@ Welcome to Tianao Zhang's (张天骜) personal website!
 
 I am currently a fourth-year undergraduate student at [Shanghai Jiao Tong University (SJTU)](https://www.sjtu.edu.cn/), majoring in Engineering Mechanics.
 
-I am an **incoming PhD student** in the [School of Computer Science](https://www.cs.sjtu.edu.cn/en/) at SJTU and will pursue my PhD directly after completing my bachelor's degree. My PhD advisor will be Prof. [Linghe Kong (孔令和)](https://www.cs.sjtu.edu.cn/~linghe.kong/), who currently advises my research. I also collaborate with Prof. [Yulun Zhang](https://yulunzhang.com/).
+I am an incoming PhD student in the [School of Computer Science](https://www.cs.sjtu.edu.cn/en/) at SJTU and will pursue my PhD directly after completing my bachelor's degree. My PhD advisor will be Prof. [Linghe Kong](https://www.cs.sjtu.edu.cn/~linghe.kong/), who currently advises my research. I also collaborate with Prof. [Yulun Zhang](https://yulunzhang.com/).
 
 My research focuses on model compression and acceleration for Large Language Models (LLMs), with an emphasis on techniques such as binarization and post-training quantization. I am dedicated to building powerful yet resource-efficient AI systems that push the boundaries of computational efficiency. ⚡
 
@@ -35,6 +35,16 @@ I am always open to collaborations and academic discussions! Feel free to reach 
 - _2025.01_: &nbsp;🎉🎉 Our paper **ARB-LLM** has been accepted to **ICLR 2025**!
 
 # 📝 Publications
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/lt-opd.png' alt="LT-OPD framework" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction](https://arxiv.org/abs/2609.32353)
+
+Junxian Li<sup>1</sup>, Ruixuan Yang<sup>1</sup>, **Tianao Zhang**, Tiange Xu, Weisheng Dong, and Yulun Zhang\*
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">NeurIPS 2026</div><img src='images/d2quant.png' alt="D²Quant framework" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -87,14 +97,15 @@ Zhiteng Li<sup>1</sup>, Xianglong Yan<sup>1</sup>, **Tianao Zhang**, Haotong Qin
 
 # 🎖 Honors and Awards
 
+- Changjiang Siyuan Scholarship (Top 1%) 长江思源奖学金 (2026)
 - Tongsheng Scholarship (Top 1%) 同声奖学金 (2025)
 - Han Ying Ju Hua Special Achievements Scholarship (Top 1%) 含英咀华专项成就奖学金 (2025)
-- Zhiyuan Honors Scholarship (Top 5%) 致远荣誉奖学金 (2023,2024,2025)
-- Excellent Undergraduate Scholarship (Top 10%) 本科生优秀奖学金 (2024, 2025)
+- Zhiyuan Honors Scholarship (Top 5%) 致远荣誉奖学金 (2023, 2024, 2025, 2026)
+- Excellent Undergraduate Scholarship (Top 10%) 本科生优秀奖学金 (2024, 2025, 2026)
 
 # 📖 Educations
 
-- _Incoming_, PhD (direct-entry) at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), Shanghai, China. Advisor: Prof. [Linghe Kong (孔令和)](https://www.cs.sjtu.edu.cn/~linghe.kong/).
+- _Incoming_, PhD at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), Shanghai, China. Advisor: Prof. [Linghe Kong](https://www.cs.sjtu.edu.cn/~linghe.kong/).
 - _2023.09 - now_, B.Eng. at [Shanghai Jiao Tong University](https://www.sjtu.edu.cn/), Shanghai, China.
 - _2020.09 - 2023.06_, High School, [The Experimental High School Attached to Beijing Normal University](http://www.sdsz.com.cn/), Beijing, China.
 
